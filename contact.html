@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Let’s talk — Nahidul Islam Rahan</title>
+<meta name="description" content="Contact Nahidul Islam Rahan by email or WhatsApp.">
+<meta name="theme-color" content="#EEE5D4">
+<script>try{if(localStorage.getItem("nr-theme")==="night")document.documentElement.classList.add("night");if(localStorage.getItem("nr-lang")==="bn")document.documentElement.lang="bn";if(sessionStorage.getItem("nr-seen"))document.documentElement.classList.add("seen")}catch(e){}</script>
+<link rel="canonical" href="https://nahidulislamrahan.vercel.app/contact">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nahidul Islam Rahan">
+<meta property="og:title" content="Let’s talk — Nahidul Islam Rahan">
+<meta property="og:description" content="Contact Nahidul Islam Rahan by email or WhatsApp.">
+<meta property="og:url" content="https://nahidulislamrahan.vercel.app/contact">
+<meta property="og:image" content="https://nahidulislamrahan.vercel.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nahidul Islam Rahan, digital marketer and video editor">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Let’s talk — Nahidul Islam Rahan">
+<meta name="twitter:description" content="Contact Nahidul Islam Rahan by email or WhatsApp.">
+<meta name="twitter:image" content="https://nahidulislamrahan.vercel.app/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://drive.google.com">
+<link rel="dns-prefetch" href="https://lh3.googleusercontent.com">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Anton&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="style.css">
+<!-- 3D goo button: Venom Button by exteestudio (MIT). See collab/LICENSE -->
+</head>
+<body>
+
+<div id="loader" aria-hidden="true"><span class="rec">● REC</span> <span id="loaderTime">00:00:00:00</span></div>
+<div id="progress" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"><i class="halo"></i><i class="ring"></i><i class="dot"></i></div>
+
+<header id="nav">
+  <a class="nav-name" href="/">nahidul islam rahan</a>
+  <nav aria-label="Main">
+    <a href="/work">Work</a>
+    <a href="/process">Process</a>
+    <a href="/about">About</a>
+    <a href="/ebook">Ebook</a>
+    <a class="nav-cta" href="/contact" aria-current="page">Let’s talk</a>
+  </nav>
+</header>
+
+<main id="top" class="page page-contact">
+
+  <section class="sec" id="contact">
+    <div class="contact-card">
+      <p class="label">04 — Contact</p>
+      <h2 class="split"><span data-split>Let’s make something</span> <span data-split>worth clicking.</span></h2>
+      <div class="rows">
+        <div class="row"><span>Email</span><a id="emailLink" href="#"></a><button type="button" id="copyEmail">Copy</button></div>
+        <div class="row"><span>WhatsApp</span><a id="waLink" href="#" target="_blank" rel="noopener"></a></div>
+      </div>
+      <ul class="socials" id="socials"></ul>
+    </div>
+
+    <form class="brief" id="brief" novalidate>
+      <p class="label">Quick brief · 30 seconds</p>
+      <h3 class="brief-h">Tell me what you need. I’ll take it from there.</h3>
+
+      <fieldset class="brief-q" data-q="services" data-multi>
+        <legend>1. What do you need? <small>Pick one or more</small></legend>
+        <div class="chips"></div>
+      </fieldset>
+      <fieldset class="brief-q" data-q="budget">
+        <legend>2. Budget</legend>
+        <div class="chips"></div>
+      </fieldset>
+      <fieldset class="brief-q" data-q="when">
+        <legend>3. When do you need it?</legend>
+        <div class="chips"></div>
+      </fieldset>
+
+      <div class="brief-fields">
+        <label>Your name <small>(optional)</small><input type="text" name="name" autocomplete="name" maxlength="80"></label>
+        <label>About your business <small>(optional)</small><textarea name="about" rows="3" maxlength="600" placeholder="What do you sell, and who buys it?"></textarea></label>
+      </div>
+
+      <p class="brief-err" id="briefErr" role="alert" hidden>Pick at least one thing you need.</p>
+      <div class="brief-send">
+        <button type="submit" class="btn btn-pro"><span class="bp-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5h16v10.5H9l-5 3.5z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/></svg></span><span class="bp-t">Send brief on WhatsApp</span><span class="bp-ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+        <a href="#" id="briefMail">or send it by email</a>
+      </div>
+    </form>
+    <footer class="foot"><span id="year"></span> Nahidul Islam Rahan. Goo button by exteestudio (MIT).</footer>
+  </section>
+
+</main>
+
+<!-- Floating 3D goo button: CSS pill first, WebGL iframe loads later -->
+<div id="collab" aria-label="Let’s collab on WhatsApp">
+  <iframe id="collabFrame" title="" aria-hidden="true" tabindex="-1" hidden></iframe>
+  <a id="collabLink" class="collab-pill" href="#" target="_blank" rel="noopener">let’s collab</a>
+</div>
+
+<script src="script.js"></script>
+<script src="features.js"></script>
+</body>
+</html>
